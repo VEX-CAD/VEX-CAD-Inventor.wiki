@@ -62,6 +62,15 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <details>
 
+<summary><b>Inventor not installing on d drive?</b></summary>
+
+> Inventor only works on your c drive.
+
+</details>
+
+
+<details>
+
 <summary><b>How do I get dark mode?</b></summary>
 
 > Go to `File`, `Options`, and select `Colors`.  Change your `In Canvas Color Scheme` to `Dark`.  
