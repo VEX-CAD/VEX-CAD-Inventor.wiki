@@ -10,10 +10,10 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 ## Version Specific
 
-#### [[Library v1.1.1 FAQ|1.2.0]] 
-#### [**Library v1.1.1 FAQ**](#1.1.1)      
-#### [**Library v1.1.0 FAQ**](#1.1.0)   
-#### [**Library v1.0.0 FAQ**](#1.0.0)   
+#### [[Library v1.2.0 FAQ|1.2.0]] 
+#### [[Library v1.1.1 FAQ|1.1.1]]      
+#### [[Library v1.1.0 FAQ|1.1.0]] 
+#### [[Library v1.0.0 FAQ|1.0.0]] 
 
 
 ## **Global**
