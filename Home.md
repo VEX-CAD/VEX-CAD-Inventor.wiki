@@ -32,11 +32,11 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <details>
 
-<summary><b>How do I cut parts?</b></summary>
+<summary><b>How do I modify parts?</b></summary>
 
 > It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
 
-> To cut parts, copy the file you want to modify and paste it in your robots folder, we recommend making a `Modified Parts` in your robot folder.  Modify the part with a sketch and extrude, then place this new part in your assembly!
+> To modify parts, copy the file you want to modify and paste it in your robots folder, we recommend making a `Modified Parts` in your robot folder.  Modify the part with a sketch and extrude, then place this new part in your assembly!
 
 </details>
 
