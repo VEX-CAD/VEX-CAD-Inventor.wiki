@@ -24,7 +24,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>How do I install the library?</b></summary>
 
-> The recommended file structure is to have a CAD folder anywhere on your computer, and place the (latest release) in this folder.  Every new robot you create will be a new folder in the CAD folder.  
+> The recommended file structure is to have a CAD folder anywhere on your computer, and place the [latest release](https://github.com/VEX-CAD/VEX-CAD-Inventor/releases/latest) in this folder.  Every new robot you create will be a new folder in the CAD folder.  
 
 > It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
 
