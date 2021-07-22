@@ -65,3 +65,13 @@ stuff goes here
 > If you want a gradient background, select the `Background` dropdown and select `Gradient`.  Then go to `Custom Schemes`, `Backgrounds` and select the colors you want.  
 
 </details>
+
+
+
+<details>
+
+<summary><b>None of my parts have texture to them!  They're all a solid color!</b></summary>
+
+> To fix this, you are going to want to place the iw_metal_02 file in your `C:\Users\Public\Documents\Autodesk\Inventor 2021\Textures\surfaces`.  [Download this file here](https://drive.google.com/file/d/1E2VljwfQL6N_EcCzzd7Aj2yOX6xzpiUA/view?usp=sharing). 
+
+</details>
