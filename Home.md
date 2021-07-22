@@ -3,7 +3,7 @@
 
 # VEX CAD Inventor FAQ
 
-Everything under [Global](#global) applies to versions of the library. Anything after that is [**VERSION SPECIFIC.**](#version-specific)
+Everything under [Global](#global) applies to all versions of the library. Anything after that is [**VERSION SPECIFIC.**](#version-specific)
 
 Feel free to ask us questions in [#help](https://discord.com/channels/703422250212261939/703424254506565712) on the [VEX CAD Discord](https://discord.gg/BKV3DJm) after reading all [Global](#global) and [Version Specific](#version-specific) questions for the version you are using.
 
@@ -18,8 +18,50 @@ stuff goes here
 
 <details>
 
+<summary><b>How do I install the library?</b></summary>
+
+> The recommended file structure is to have a CAD folder anywhere on your computer, and place the (latest release) in this folder.  Every new robot you create will be a new folder in the CAD folder.  
+
+> It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
+
+</details>
+
+
+<details>
+
+<summary><b>How do I cut parts?</b></summary>
+
+> It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
+
+> To cut parts, copy the file you want to modify and paste it in your robots folder, we recommend making a `Modified Parts` in your robot folder.  Modify the part with a sketch and extrude, then place this new part in your assembly!
+
+</details>
+
+
+<details>
+
 <summary><b>How do I download Autodesk Fusion 360 for free?</b></summary>
 
-> [Follow this link for a free educational license](https://www.autodesk.com/products/fusion-360/students-teachers-educators). You may have to confirm your enrollment at a school with a document of some sort.
+> [Follow this link for a free educational license](https://www.autodesk.com/education/free-software/inventor-professional). You may have to confirm your enrollment at a school with a document of some sort.
+
+</details>
+
+
+<details>
+
+<summary><b>Does this library work on Inventor 2020 or 2021?  Do I need 2022?</b></summary>
+
+> You need the latest version of 2020, any version of 2021 or 2022 for this library to open correctly. 
+
+</details>
+
+
+<details>
+
+<summary><b>How do I get dark mode?</b></summary>
+
+> Go to `File`, `Options`, and select `Colors`.  Change your `In Canvas Color Scheme` to `Dark`.  
+
+> If you want a gradient background, select the `Background` dropdown and select `Gradient`.  Then go to `Custom Schemes`, `Backgrounds` and select the colors you want.  
 
 </details>
