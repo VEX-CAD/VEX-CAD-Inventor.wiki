@@ -64,7 +64,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>Inventor not installing on d drive?</b></summary>
 
-> Inventor only works on your c drive.
+> Inventor only works on your c drive, however it's fine to put your library on your d drive.
 
 </details>
 
