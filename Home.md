@@ -88,3 +88,12 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 > To fix this, you are going to want to place the iw_metal_02 file in your `C:\Users\Public\Documents\Autodesk\Inventor 2021\Textures\surfaces`.  [Download this file here](https://drive.google.com/file/d/1E2VljwfQL6N_EcCzzd7Aj2yOX6xzpiUA/view?usp=sharing). 
 
 </details>
+
+<details>
+
+<summary><b>How do I get rid of all of the little orange circles??  I just wanna render ;9</b></summary>
+
+> Go to the `View` tab in the ribbon.  At the very right, there is a drop down called `Object Visibility`.  Turn off `Construction Surfaces`.
+
+
+</details>
