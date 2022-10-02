@@ -80,7 +80,6 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 </details>
 
 
-
 <details>
 
 <summary><b>None of my parts have texture to them!  They're all a solid color!</b></summary>
@@ -89,11 +88,21 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 </details>
 
+
 <details>
 
 <summary><b>How do I get rid of all of the little orange circles??  I just wanna render ;9</b></summary>
 
 > Go to the `View` tab in the ribbon.  At the very right, there is a drop down called `Object Visibility`.  Turn off `Construction Surfaces`.
+
+</details>
+
+
+<details>
+
+<summary><b>How do I use hinges and pneumatic pistons?</b></summary>
+
+In your active assembly, place either your desired assembly (hinge or piston). In the part tree, right click on the part, and click adaptive. Then save your assembly, and you should be able to move the piston or hinge as desired while not breaking the part assembly.
 
 
 </details>
