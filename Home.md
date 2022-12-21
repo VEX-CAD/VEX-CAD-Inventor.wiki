@@ -53,9 +53,9 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <details>
 
-<summary><b>Does this library work on Inventor 2020 or 2021?  Do I need 2022?</b></summary>
+<summary><b>Does this library work on Inventor 2021 or 2022?  Do I need 2023?</b></summary>
 
-> You need the latest version of 2020, any version of 2021 or 2022 for this library to open correctly. 
+> You need Inventor 2023 for this library to open correctly. 
 
 </details>
 
