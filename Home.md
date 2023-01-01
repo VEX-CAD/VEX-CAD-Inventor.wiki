@@ -25,7 +25,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 <summary><b>How do I install the library?</b></summary>
 
 > The recommended file structure is to have a CAD folder anywhere on your computer, and place the [latest release](https://github.com/VEX-CAD/VEX-CAD-Inventor/releases/latest) in this folder.  Every new robot you create will be a new folder in the CAD folder.  
-
+> People have found success using a Git Client like [Github Desktop](https://desktop.github.com) to consistently download the library without missing parts or corrupted files.
 > It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
 
 </details>
@@ -64,7 +64,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>Inventor not installing on d drive?</b></summary>
 
-> Inventor only works on your c drive, however it's fine to put your library on your d drive.
+> Inventor only works on your c drive, however, it's fine to put your library on your d drive.
 
 </details>
 
@@ -102,7 +102,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>How do I use hinges and pneumatic pistons?</b></summary>
 
-In your active assembly, place either your desired assembly (hinge or piston). In the part tree, right click on the part, and click adaptive. Then save your assembly, and you should be able to move the piston or hinge as desired while not breaking the part assembly.
+In your active assembly, place either your desired assembly (hinge or piston). In the part tree, right-click on the part, and click adaptive. Then save your assembly, and you should be able to move the piston or hinge as desired while not breaking the part assembly.
 
 
 </details>
