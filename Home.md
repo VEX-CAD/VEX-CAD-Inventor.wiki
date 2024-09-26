@@ -24,10 +24,26 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>How do I install the library?</b></summary>
 
-> The recommended file structure is to have a CAD folder anywhere on your computer, and place the [latest release](https://github.com/VEX-CAD/VEX-CAD-Inventor/releases/latest) in this folder.  Every new robot you create will be a new folder in the CAD folder.  
+> The recommended file structure is to have a CAD folder anywhere on your computer, and place the [latest release](https://github.com/VEX-CAD/VEX-CAD-Inventor/releases/latest) in this folder. Every new robot you create will be a new folder in the CAD folder. It also is highly recommended to make an Inventor project file to make everything run smoother (instructions below). 
 > People have found success using a Git Client like [Github Desktop](https://desktop.github.com) to consistently download the library without missing parts or corrupted files.
 > It's important that you don't modify files in the library!  If you do, they will update in every assembly you have with the modified part!  
 
+</details>
+
+<details>
+
+<summary><b>How do I make a new Inventor project file?</b></summary>
+
+> 1. Open **Project Editor 2024**.
+> 2. Click the **New** button on the bottom.
+> 3. Select **"New Single User Project"**.
+> 4. Name the file something that makes sense, like **"VEX CAD"**.
+> 5. Set the **"Project (Workspace) Folder**, to a folder on your computer that will hold all of your CAD files, including the library and any robot CADs that you make.
+> 6. Click **Finish**.
+> 7. Back in the main Project Editior screen, **right-click** on **"Frequently Used Subfolders"** and click **"Add Path"**  
+> 8. Rename **"Folder"** to **"VEX Library"** and set the path to the location of your downloaded library in the main folder.
+> 9. Click **"Save"** then **"Close"** on the bottom-right.
+> 10. Set Inventor to use your new project file by clicking **"Inventor"** on the bottom-left.
 </details>
 
 
@@ -53,18 +69,9 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <details>
 
-<summary><b>Does this library work on Inventor 2021 or 2022?  Do I need 2023?</b></summary>
+<summary><b>Does this library work on Inventor 2021, 2022, or 2023?  Do I need 2024?</b></summary>
 
-> You need Inventor 2023 for this library to open correctly. 
-
-</details>
-
-
-<details>
-
-<summary><b>Inventor not installing on d drive?</b></summary>
-
-> Inventor only works on your c drive, however, it's fine to put your library on your d drive.
+> You will need Inventor 2024 for this library to work correctly. 
 
 </details>
 
@@ -102,7 +109,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>How do I use hinges and pneumatic pistons?</b></summary>
 
-In your active assembly, place either your desired assembly (hinge or piston). In the part tree, right-click on the part, and click adaptive. Then save your assembly, and you should be able to move the piston or hinge as desired while not breaking the part assembly.
+In your active assembly, place either your desired assembly (hinge or piston). In the part tree, right-click on the part, and click **flexible**. Then you should be able to move the piston or hinge as desired without breaking the part assembly.
 
 
 </details>
